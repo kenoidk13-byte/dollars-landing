@@ -906,7 +906,7 @@ const SONG_FILES = [
   'BLACK SOUL.mp3',
   'Kingdom of Filth.mp3',
   'SAME MUD.mp3',
-  'Zombie Nation (1).mp3'
+  'Zombie Nation.mp3'
 ];
 
 const trackAudio = $('#trackAudio');

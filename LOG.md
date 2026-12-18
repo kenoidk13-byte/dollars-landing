@@ -167,3 +167,8 @@ Live: https://kenoidk13-byte.github.io/dollars-landing/
 - Секция Tracks: «fifteen songs recorded on the wrong side of the afterlife» → «fifteen tracks from the wrong side of the afterlife»; «fifteen songs. zero refunds.» → «fifteen tracks. zero refunds.».
 - Снапшоты `.mobile-snapshot/index.html`, `.desktop-snapshot/index.html` синхронизированы.
 - Бейстер: `script.js?v=457` → **`458`** (style.css — `515`).
+
+### `uncommitted` — переименование Zombie Nation (2026-12-18)
+- Файл `songs/Zombie Nation (1).mp3` → `songs/Zombie Nation.mp3`.
+- В `SONG_FILES` и снапшотах: `Zombie Nation (1).mp3` → `Zombie Nation.mp3`.
+- Бейстер: `script.js?v=458` → **`459`** (style.css — `515`).
