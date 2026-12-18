@@ -150,3 +150,9 @@
 - Карточки THE BAND: тизеры Voice (Kyle&Loki) и Pulse (Stacy) сокращены до ~360–370 символов в стиле остальных
   (био 182px, карточка 543px — как Rusty; Melvin остаётся 574/213).
 - Бейстер: `style.css?v=490` → **`491`** (script.js не менялся — `?v=445`).
+
+## Треки: +4 новых (2026-12-18, ДЕСКТОП)
+- В `SONG_FILES` добавлены BLACK SOUL.mp3, Kingdom of Filth.mp3, SAME MUD.mp3, Zombie Nation (1).mp3 (итого 15).
+- Текст в секции Tracks: eleven → fifteen songs (обе строки). Десктопный вёрстка/стили не тронуты.
+- Файлы добавлены в `songs/`. Снапшот синхронизирован (`cp index.html script.js .desktop-snapshot/`).
+- Бейстер: `script.js?v=456` → **`457`** (style.css не менялся — `515`).

@@ -156,3 +156,9 @@ Live: https://kenoidk13-byte.github.io/dollars-landing/
 1. Взять файл-эталон из `.desktop-snapshot/` или `.mobile-snapshot/` (там зафиксировано проверенное состояние).
 2. Или `git revert <commit>` / `git checkout <commit> -- index.html style.css script.js`.
 3. После отката — поднять бейстеры в `index.html`, иначе браузер отдаст старое из кеша.
+
+### `uncommitted` — 4 новых трека (2026-12-18)
+- Добавлены в `songs/`: BLACK SOUL.mp3, Kingdom of Filth.mp3, SAME MUD.mp3, Zombie Nation (1).mp3.
+- `script.js`: список `SONG_FILES` расширен с 11 до 15 треков; `index.html`: «eleven songs» → «fifteen songs» в двух местах.
+- Снапшоты `.mobile-snapshot/` и `.desktop-snapshot/` синхронизированы (index.html + script.js).
+- Бейстер: `script.js?v=456` → **`457`** (style.css остался `515`).

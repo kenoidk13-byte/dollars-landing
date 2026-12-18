@@ -188,3 +188,9 @@
   на ≤900px ник остаётся 18px, тело модалки глобальное `max-width:1100px`, поведение = baseline.
 - Тизеры карточек Voice и Pulse сокращены (общий контент десктоп+мобила): высота био 182px на 390–900 как у Rusty.
 - Бейстер: `style.css?v=490` → **`491`** (script.js не менялся — `?v=445`).
+
+## Треки: +4 новых (2026-12-18, МОБИЛА)
+- В `SONG_FILES` добавлены BLACK SOUL.mp3, Kingdom of Filth.mp3, SAME MUD.mp3, Zombie Nation (1).mp3 (итого 15).
+- Текст в секции Tracks: eleven → fifteen songs (обе строки).
+- Файлы добавлены в `songs/`. Снапшот синхронизирован (`cp index.html script.js .mobile-snapshot/`).
+- Бейстер: `script.js?v=456` → **`457`** (style.css не менялся — `515`).

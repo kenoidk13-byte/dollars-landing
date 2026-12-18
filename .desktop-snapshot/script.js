@@ -902,7 +902,11 @@ const SONG_FILES = [
   'Ronin (The Empty Blade).mp3',
   'Self-Entombed.mp3',
   'War.mp3',
-  'Without You.mp3'
+  'Without You.mp3',
+  'BLACK SOUL.mp3',
+  'Kingdom of Filth.mp3',
+  'SAME MUD.mp3',
+  'Zombie Nation (1).mp3'
 ];
 
 const trackAudio = $('#trackAudio');
