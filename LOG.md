@@ -162,3 +162,8 @@ Live: https://kenoidk13-byte.github.io/dollars-landing/
 - `script.js`: список `SONG_FILES` расширен с 11 до 15 треков; `index.html`: «eleven songs» → «fifteen songs» в двух местах.
 - Снапшоты `.mobile-snapshot/` и `.desktop-snapshot/` синхронизированы (index.html + script.js).
 - Бейстер: `script.js?v=456` → **`457`** (style.css остался `515`).
+
+### `uncommitted` — переформулировка текста про количество треков (2026-12-18)
+- Секция Tracks: «fifteen songs recorded on the wrong side of the afterlife» → «fifteen tracks from the wrong side of the afterlife»; «fifteen songs. zero refunds.» → «fifteen tracks. zero refunds.».
+- Снапшоты `.mobile-snapshot/index.html`, `.desktop-snapshot/index.html` синхронизированы.
+- Бейстер: `script.js?v=457` → **`458`** (style.css — `515`).
