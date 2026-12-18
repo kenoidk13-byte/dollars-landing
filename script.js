@@ -910,7 +910,8 @@ const SONG_FILES = [
 ];
 
 const SONG_TITLES = {
-  'SAME MUD.mp3': 'Same Mud'
+  'SAME MUD.mp3': 'Same Mud',
+  'BLACK SOUL.mp3': 'Black Soul'
 };
 
 const trackAudio = $('#trackAudio');

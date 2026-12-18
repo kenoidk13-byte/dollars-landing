@@ -178,3 +178,7 @@ Live: https://kenoidk13-byte.github.io/dollars-landing/
 - `Kingdom of Filth.mp3` — 3-е место, `Zombie Nation.mp3` — 4-е место.
 - Остальные треки сдвинулись соответственно; `Below the Tread.mp3` теперь последний.
 - Снапшоты синхронизированы. Бейстер: `script.js?v=459` → **`460`**.
+
+### `uncommitted` — имя Black Soul (2026-12-18)
+- `BLACK SOUL.mp3` → отображается «Black Soul» через `SONG_TITLES`.
+- Снапшоты синхронизированы. Бейстер: `script.js?v=460` → **`461`**.
