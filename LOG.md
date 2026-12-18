@@ -172,3 +172,9 @@ Live: https://kenoidk13-byte.github.io/dollars-landing/
 - Файл `songs/Zombie Nation (1).mp3` → `songs/Zombie Nation.mp3`.
 - В `SONG_FILES` и снапшотах: `Zombie Nation (1).mp3` → `Zombie Nation.mp3`.
 - Бейстер: `script.js?v=458` → **`459`** (style.css — `515`).
+
+### `uncommitted` — порядок и имя в плейлисте (2026-12-18)
+- `SAME MUD.mp3` → отображается «Same Mud», перенесён на 2-е место.
+- `Kingdom of Filth.mp3` — 3-е место, `Zombie Nation.mp3` — 4-е место.
+- Остальные треки сдвинулись соответственно; `Below the Tread.mp3` теперь последний.
+- Снапшоты синхронизированы. Бейстер: `script.js?v=459` → **`460`**.

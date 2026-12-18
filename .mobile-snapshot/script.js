@@ -893,7 +893,9 @@ if (lbTouch) {
 /* ============ track list player ============ */
 const SONG_FILES = [
   'Anthem.mp3',
-  'Below the Tread.mp3',
+  'SAME MUD.mp3',
+  'Kingdom of Filth.mp3',
+  'Zombie Nation.mp3',
   'Fuck the System.mp3',
   'Gods and Monsters.mp3',
   'Iron.mp3',
@@ -904,10 +906,12 @@ const SONG_FILES = [
   'War.mp3',
   'Without You.mp3',
   'BLACK SOUL.mp3',
-  'Kingdom of Filth.mp3',
-  'SAME MUD.mp3',
-  'Zombie Nation.mp3'
+  'Below the Tread.mp3'
 ];
+
+const SONG_TITLES = {
+  'SAME MUD.mp3': 'Same Mud'
+};
 
 const trackAudio = $('#trackAudio');
 const trackList = $('#trackList');
@@ -930,7 +934,7 @@ function setTrackPlaying(i, playing) {
 }
 
 SONG_FILES.forEach((file, i) => {
-  const title = file.replace(/\.mp3$/i, '');
+  const title = SONG_TITLES[file] || file.replace(/\.mp3$/i, '');
   const li = document.createElement('li');
   li.className = 'track-row';
 
